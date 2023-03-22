@@ -12,9 +12,9 @@ The intention is to provide support for s14clock users. Initially it will be Q&A
 
 | Offset | File Name      |
 |--------|----------------|
-|0x1000  | bootloader.bin |
-|0x8000  | partitions.bin |
-|0x10000 | firmware??_?_?.bin|
+|0x10000 | bootloader.bin |
+|0x80000 | partitions.bin |
+|0x100000| firmware??_?_?.bin|
 
 Bin files can be download from the [s14clock source repository](https://github.com/simpleavr/s14clock)
 
