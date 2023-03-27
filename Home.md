@@ -17,6 +17,7 @@ The intention is to provide support for s14clock users. Initially it will be Q&A
 |0x10000| firmware??_?_?.bin|
 
 Bin files can be download from the [s14clock source repository](https://github.com/simpleavr/s14clock)
+*Skip "Erase" and flashing only firmware??_?_?.bin at 0x10000 if you only want to upgrade firmware
 
 
 
