@@ -1,6 +1,42 @@
 ## Welcome to the s14clock wiki!
 The intention is to provide support for s14clock users. Initially it will be Q&A captured via interaction w/ s14clock users.
 
+**2023-03-26** The most common problem with soldering is cold solder joints. To avoid this you can heat the component with your iron first, then apply solder, and wait for one or two seconds before lifting your iron.
+
+You may discover some digits or segments does not light up, and this is caused by cold solder joints. The following map (for S14-24) allow you to trace which connections need to be reflowed to fix these joints. If you have a flew of these, reflow all joints (add flux, allow solder on joint for an extra second, etc) can help.
+
+|PNT A |PNT B|PNT A |PNT B|PNT A |PNT B|PNT A |PNT B|
+|------|-----|------|-----|------|-----|------|-----|
+|SEG A |IO 11|SEG B |IO 13|SEG C |IO 1 |SEG D |IO 5 |
+|SEG E |IO 2 |SEG F |IO 14|SEG G1|IO 3 |SEG G2|IO 4 |
+|SEG H |IO 8 |SEG J |IO 9 |SEG K |IO 10|SEG L |IO 12|
+|SEG M |IO 6 |SEG N |IO 7 |SEG dp|N/A  |      |     |
+|DIG 1 |IO 34|DIG 2 |IO 16|DIG 3 |IO 17|DIG 4 |IO 18|
+|DIG 5 |IO 21|DIG 6 |IO 33|DIG 7 |IO 36|DIG 8 |IO 35|
+|P19   |IO 15|      |     |      |     |      |     |
+|P23   |IO 37|P22   |IO 38|P21   |IO 39|P20   |IO 40|
+|DIG 9 |P13  |DIG 10|P14  |DIG 11|P15  |DIG 12|P16  |
+|DIG 13|P11  |DIG 14|P6   |DIG 15|P5   |DIG 16|P7   |
+|DIG 17|P8   |DIG 18|P9   |DIG 19|P10  |DIG 20|P17  |
+|DIG 21|P3   |DIG 22|P2   |DIG 23|P1   |DIG 24|P4   |
+
+* SEG ?? refers to segments of LED modules, you can locate pin numbers from back of PCB
+* IO ?? refers to IO port of S2 mini unit, they are labeled on the PCB footprint
+* P?? refers to the 74HC154D chip, they are pin numbers, you have to count from pin 1 to locate joint
+* 74HC154D is a 4 to 16 line decoder, 4 IOs from the S2 mini are expanded to 16 LED module digits
+* 4 LED modules are used for 24 characters, digit numbers are extended from left to right, i.e. DIG 24 is D6 of the 4th module.
+
+```
+    ___ A
+  F|\|/|B (HJK)
+    - - G1 G2
+  E|/|\|C (NML)
+    ___ D
+```
+
+When you have ghosting or multiple digits or segments light up when they shouldn't, you may have solder bridges or excessive solder on certain joints (which is adjacent to very thin traces nearby). Try to reflow 74HC154D and remove excessive solder (by wick or other means) if it appears that there are too much.
+
+
 **2023-03-22** with 6 units of S14-24 shipped out, it is discovered that the ESP32 AP (initial setup mode) may not accept password or connection. This could happen after the unit have been "disconnect" (i.e. forget WIFI credentials) one or several times. I had discovered this while preparing assembled units to be shipped out. In this case, one need to erase the S2 mini, and flash everything (including bootloader) to correct this issue.
 
 ### Erase unit and flash everything (including bootloader) again
