@@ -5,6 +5,7 @@ The intention is to provide support for s14clock users. Initially it will be Q&A
 
 You may discover some digits or segments does not light up, and this is caused by cold solder joints. The following map (for S14-24) allow you to trace which connections need to be reflowed to fix these joints. If you have a flew of these, reflow all joints (add flux, allow solder on joint for an extra second, etc) can help.
 
+**S14-24 (24 character unit)**
 |PNT A |PNT B|PNT A |PNT B|PNT A |PNT B|PNT A |PNT B|
 |------|-----|------|-----|------|-----|------|-----|
 |SEG A |IO 11|SEG B |IO 13|SEG C |IO 1 |SEG D |IO 5 |
@@ -20,11 +21,22 @@ You may discover some digits or segments does not light up, and this is caused b
 |DIG 17|P8   |DIG 18|P9   |DIG 19|P10  |DIG 20|P17  |
 |DIG 21|P3   |DIG 22|P2   |DIG 23|P1   |DIG 24|P4   |
 
-* SEG ?? refers to segments of LED modules, you can locate pin numbers from back of PCB
+**S14-12 (12 character unit)**
+|PNT A |PNT B|PNT A |PNT B|PNT A |PNT B|PNT A |PNT B|
+|------|-----|------|-----|------|-----|------|-----|
+|SEG A |IO 17|SEG B |IO 21|SEG C |IO 1 |SEG D |IO 3 |
+|SEG E |IO 2 |SEG F |IO 18|SEG G1|IO 5 |SEG G2|IO 4 |
+|SEG H |IO 34|SEG J |IO 33|SEG K |IO 36|SEG L |IO 9 |
+|SEG M |IO 6 |SEG N |IO 7 |SEG dp|IO 15|      |     |
+|DIG 1 |IO 10|DIG 2 |IO 12|DIG 3 |IO 13|DIG 4 |IO 14|
+|DIG 5 |IO 16|DIG 6 |IO 8 |DIG 7 |IO 11|DIG 8 |IO 35|
+|DIG 9 |IO 38|DIG 10|IO 37|DIG 11|IO 40|DIG 12|IO 39|
+
+* SEG ?? refers to segments of LED modules, you can locate them from pin labels on back of PCB
 * IO ?? refers to IO port of S2 mini unit, they are labeled on the PCB footprint
-* P?? refers to the 74HC154D chip, they are pin numbers, you have to count from pin 1 to locate joint
-* 74HC154D is a 4 to 16 line decoder, 4 IOs from the S2 mini are expanded to 16 LED module digits
-* 4 LED modules are used for 24 characters, digit numbers are extended from left to right, i.e. DIG 24 is D6 of the 4th module.
+* 2/4 LED modules are used for 24 characters, digit numbers are extended from left to right, i.e. DIG 24 is D6 of the 4th module.
+* P?? refers to the 74HC154D chip, they are pin numbers, you have to count from pin 1 to locate joint (S14-24)
+* 74HC154D is a 4 to 16 line decoder, 4 IOs from the S2 mini are expanded to 16 LED module digits (S14-24)
 
 ```
     ___ A
