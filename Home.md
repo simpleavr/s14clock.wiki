@@ -73,7 +73,7 @@ The intention is to provide support for s14clock users. Initially it will be Q&A
 |0x8000 | partitions.bin |
 |0x10000| firmware??_?_?.bin|
 
->Bin files can be download from the [s14clock source repository](https://github.com/simpleavr/s14clock), Ex. firmware24_2_1.bin for 24 character unit V2.1 firmware.
+>Bin files can be download from the [s14clock source repository](https://github.com/simpleavr/s14clock), select the proper **release** like v2.0.1. Ex. firmware24_2_1.bin for 24 character unit V2.1 firmware.
 
 ### Flash New Firmware
 >Procedure is similar to [Erase and Flash All](###erase-and-flash-all) Skip "Erase" and flashing only firmware??_?_?.bin at 0x10000 if you only want to upgrade firmware.
