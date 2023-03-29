@@ -51,7 +51,7 @@ The intention is to provide support for s14clock users. Initially it will be Q&A
 ```
     ___ A
   F|\|/|B (HJK)
-    - - G1 G2
+ G1 - - G2
   E|/|\|C (NML)
     ___ D
 ```
