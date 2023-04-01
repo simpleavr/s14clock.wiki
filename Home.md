@@ -1,10 +1,12 @@
 ## Welcome to the s14clock wiki!
 The intention is to provide support for s14clock users. Initially it will be Q&A captured via interaction w/ s14clock users.
+Releases will be made periodically with feature enhancement and bug fixes, "watch" this repository for "releases" and you will be notified when new binaries become available.
 
 * [Erase and Flash All](###erase-and-flash-all)
 * [Flash New Firmware](###flash-new-firmware)
 * [Soldering Tips](###soldering-tips)
 
+**2023-04-01** Word of caution for developers, the S14Clock hardware uses direct multiplexing to drive the LED segments, there are no current limiting resistors, be very carefully working on the multiplexing code blocks. If the multiplexing become interrupted, prolong current stays can damage the LED segments and / or the S2 Mini IO ports.
 
 **2023-03-26** The most common problem with soldering is cold solder joints. To avoid this you can heat the component with your iron first, then apply solder, and wait for one or two seconds before lifting your iron. See [soldering tips](###soldering-tips).
 
@@ -15,32 +17,31 @@ The intention is to provide support for s14clock users. Initially it will be Q&A
 >You may discover some digits or segments does not light up, and this is caused by cold solder joints. The following map (for S14-24) allow you to trace which connections need to be reflowed to fix these joints. If you have a flew of these, reflow all joints (add flux, allow solder on joint for an extra second, etc) can help.
 
 **S14-24 (24 character unit)**
-|Joint       |Joint       |Joint       |Joint       |
-|------------|------------|------------|------------|
-|SEG A -IO 11|SEG B -IO 13|SEG C -IO 1 |SEG D -IO 5 |
-|SEG E -IO 2 |SEG F -IO 14|SEG G1-IO 3 |SEG G2-IO 4 |
-|SEG H -IO 8 |SEG J -IO 9 |SEG K -IO 10|SEG L -IO 12|
-|SEG M -IO 6 |SEG N -IO 7 |SEG dp-N/A  |            |
-|DIG 1 -IO 34|DIG 2 -IO 16|DIG 3 -IO 17|DIG 4 -IO 18|
-|DIG 5 -IO 21|DIG 6 -IO 33|DIG 7 -IO 36|DIG 8 -IO 35|
-|P19   -IO 15|            |      -     |            |
-|P23   -IO 37|P22   -IO 38|P21   -IO 39|P20   -IO 40|
-|DIG 9 -P13  |DIG 10-P14  |DIG 11-P15  |DIG 12-P16  |
-|DIG 13-P11  |DIG 14-P6   |DIG 15-P5   |DIG 16-P7   |
-|DIG 17-P8   |DIG 18-P9   |DIG 19-P10  |DIG 20-P17  |
-|DIG 21-P3   |DIG 22-P2   |DIG 23-P1   |DIG 24-P4   |
-
+|Joint    |Joint    |Joint    |Joint    |
+|---------|---------|---------|---------|
+|SEGA,IO11|SEGB,IO13|SEGC,IO1 |SEGD,IO5 |
+|SEGE,IO2 |SEGF,IO14|SEGG1,IO3|SEGG2,IO4|
+|SEGH,IO8 |SEGJ,IO9 |SEGK,IO10|SEGL,IO12|
+|SEGM,IO6 |SEGN,IO7 |SEGdp,N/A|         |
+|DIG1,IO34|DIG2,IO16|DIG3,IO17|DIG4,IO18|
+|DIG5,IO21|DIG6,IO33|DIG7,IO36|DIG8,IO35|
+|P19,IO15 |         |         |         |
+|P23,IO37 |P22,IO38 |P21,IO39 |P20,IO40 |
+|DIG9,P13 |DIG10,P14|DIG11,P15|DIG12,P16|
+|DIG13,P11|DIG14,P6 |DIG15,P5 |DIG16,P7 |
+|DIG17,P8 |DIG18,P9 |DIG19,P10|DIG20,P17|
+|DIG21,P3 |DIG22,P2 |DIG23,P1 |DIG24,P4 |
 
 **S14-12 (12 character unit)**
-|Joint       |Joint       |Joint       |Joint       |
-|------------|------------|------------|------------|
-|SEG A -IO 17|SEG B -IO 21|SEG C -IO 1 |SEG D -IO 3 |
-|SEG E -IO 2 |SEG F -IO 18|SEG G1-IO 5 |SEG G2-IO 4 |
-|SEG H -IO 34|SEG J -IO 33|SEG K -IO 36|SEG L -IO 9 |
-|SEG M -IO 6 |SEG N -IO 7 |SEG dp-IO 15|            |
-|DIG 1 -IO 10|DIG 2 -IO 12|DIG 3 -IO 13|DIG 4 -IO 14|
-|DIG 5 -IO 16|DIG 6 -IO 8 |DIG 7 -IO 11|DIG 8 -IO 35|
-|DIG 9 -IO 38|DIG 10-IO 37|DIG 11-IO 40|DIG 12-IO 39|
+|Joint    |Joint    |Joint    |Joint    |
+|---------|---------|---------|---------|
+|SEGA,IO17|SEGB,IO21|SEGC,IO1 |SEGD,IO3 |
+|SEGE,IO2 |SEGF,IO18|SEGG1,IO5|SEGG2,IO4|
+|SEGH,IO34|SEGJ,IO33|SEGK,IO36|SEGL,IO9 |
+|SEGM,IO6 |SEGN,IO7 |SEGdp,IO15|         |
+|DIG1,IO10|DIG2,IO12|DIG3,IO13|DIG4,IO14|
+|DIG5,IO16|DIG6,IO8 |DIG7,IO11|DIG8,IO35|
+|DIG9,IO38|DIG10,IO37|DIG11,IO40|DIG12,IO39|
 
 * SEG ?? refers to segments of LED modules, you can locate them from pin labels on back of PCB
 * IO ?? refers to IO port of S2 mini unit, they are labeled on the PCB footprint
