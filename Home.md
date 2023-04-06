@@ -2,9 +2,9 @@
 The intention is to provide support for s14clock users. Initially it will be Q&A captured via interaction w/ s14clock users.
 Releases will be made periodically with feature enhancement and bug fixes, "watch" this repository for "releases" and you will be notified when new binaries become available.
 
-* [Erase and Flash All](###erase-and-flash-all)
-* [Flash New Firmware](###flash-new-firmware)
-* [Soldering Tips](###soldering-tips)
+* [Erase and Flash All](#erase-and-flash-all)
+* [Flash New Firmware](#flash-new-firmware)
+* [Soldering Tips](#soldering-tips)
 
 **2023-04-01** Word of caution for developers, the S14Clock hardware uses direct multiplexing to drive the LED segments, there are no current limiting resistors, be very carefully working on the multiplexing code blocks. If the multiplexing become interrupted, prolong current stays can damage the LED segments and / or the S2 Mini IO ports.
 
