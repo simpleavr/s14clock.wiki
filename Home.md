@@ -6,6 +6,10 @@ Releases will be made periodically with feature enhancement and bug fixes, "watc
 * [Flash New Firmware](#flash-new-firmware)
 * [Soldering Tips](#soldering-tips)
 
+**2023-04-06** S14Clock build, instructional video, click to watch
+
+[![YouTube Video](https://img.youtube.com/vi/Y4vDUCoCC3w/0.jpg)](https://www.youtube.com/watch?v=Y4vDUCoCC3w)
+
 **2023-04-01** Word of caution for developers, the S14Clock hardware uses direct multiplexing to drive the LED segments, there are no current limiting resistors, be very carefully working on the multiplexing code blocks. If the multiplexing become interrupted, prolong current stays can damage the LED segments and / or the S2 Mini IO ports.
 
 **2023-03-26** The most common problem with soldering is cold solder joints. To avoid this you can heat the component with your iron first, then apply solder, and wait for one or two seconds before lifting your iron. See [soldering tips](###soldering-tips).
