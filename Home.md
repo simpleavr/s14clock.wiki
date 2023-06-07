@@ -6,6 +6,8 @@ Releases will be made periodically with feature enhancement and bug fixes, "watc
 * [Flash New Firmware](#flash-new-firmware)
 * [Soldering Tips](#soldering-tips)
 
+**2023-06-07** V3 hardware (24 characters) released, 74HC154 eliminated. New circuit design adds charliplexing to led multiplexing to simplify design. No more SMD to solder makes a more robust kit.
+
 **2023-04-06** S14Clock build, instructional video, click to watch
 
 [![YouTube Video](https://img.youtube.com/vi/Y4vDUCoCC3w/0.jpg)](https://www.youtube.com/watch?v=Y4vDUCoCC3w)
@@ -78,7 +80,7 @@ Releases will be made periodically with feature enhancement and bug fixes, "watc
 |0x8000 | partitions.bin |
 |0x10000| firmware??_?_?.bin|
 
->Bin files can be download from the [s14clock source repository](https://github.com/simpleavr/s14clock), select the proper **release** like v2.0.1. Ex. firmware24_2_1.bin for 24 character unit V2.1 firmware.
+>Bin files can be download from the [s14clock source repository](https://github.com/simpleavr/s14clock/tree/main/bin), select the proper version and variant. Ex. firmware24_v202.bin, firmware24_201.bin for 24 character unit V2.1 firmware. Version 2.0.2 and above has common firmware binaries supporting all hardware variants (both 12 and 24 character) via HW detection.
 
 ### Flash New Firmware
 >Procedure is similar to [Erase and Flash All](###erase-and-flash-all) Skip "Erase" and flashing only firmware??_?_?.bin at 0x10000 if you only want to upgrade firmware.
