@@ -80,11 +80,11 @@ Releases will be made periodically with feature enhancement and bug fixes, "watc
 |0x8000 | partitions.bin |
 |0x10000| firmware??_?_?.bin|
 
->Bin files can be download from the [s14clock source repository](https://github.com/simpleavr/s14clock/tree/main/bin), select the proper version and variant. Ex. firmware24_v202.bin, firmware24_201.bin for 24 character unit V2.1 firmware. Version 2.0.2 and above has common firmware binaries supporting all hardware variants (both 12 and 24 character) via HW detection.
+>Bin files can be download from the [s14clock source repository, bin directory](https://github.com/simpleavr/s14clock/tree/main/bin), select the proper version and variant. Ex. firmware24_v202.bin, firmware24_201.bin for 24 character unit V2.1 firmware. Version 2.0.2 and above has common firmware binaries supporting all hardware variants (both 12 and 24 character) via HW detection. You have to select and click on the file of choice, then locate and click on a download (download raw file) icon to initiate the download.
 
 ### Flash New Firmware
 >Procedure is similar to [Erase and Flash All](###erase-and-flash-all) Skip "Erase" and flashing only firmware??_?_?.bin at 0x10000 if you only want to upgrade firmware.
-Bin files can be download from the [s14clock source repository](https://github.com/simpleavr/s14clock), Ex. firmware24_2_1.bin for 24 character unit V2.1 firmware.
+Bin files can be download from the [s14clock source repository, bin directory](https://github.com/simpleavr/s14clock/tree/main/bin), Ex. firmware24_201.bin for 24 character unit V2.1 firmware.
 
 
 
