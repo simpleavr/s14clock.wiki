@@ -6,7 +6,7 @@ Releases will be made periodically with feature enhancement and bug fixes, "watc
 * [Flash New Firmware](#flash-new-firmware)
 * [Soldering Tips](#soldering-tips)
 
-**2023-06-07** V3 hardware (24 characters) released, 74HC154 eliminated. New circuit design adds charliplexing to led multiplexing to simplify design. No more SMD to solder makes a more robust kit.
+**2023-06-07** V3 hardware (24 characters) released, **74HC154 eliminated**. New circuit design adds charliplexing to led multiplexing to simplify design. No more SMD to solder makes a more robust kit.
 
 **2023-04-06** S14Clock build, instructional video, click to watch
 
@@ -20,9 +20,14 @@ Releases will be made periodically with feature enhancement and bug fixes, "watc
 
 
 ### Soldering Tips
+
+>Post July 2023 units are of HW version 3.0, there are no more SMD components to solder.
+
 >You may discover some digits or segments does not light up, and this is caused by cold solder joints. The following map (for S14-24) allow you to trace which connections need to be reflowed to fix these joints. If you have a flew of these, reflow all joints (add flux, allow solder on joint for an extra second, etc) can help.
 
-**S14-24 (24 character unit)**
+**The following applies to HW 2.1 (pre July 2023 units)**
+
+**S14-24 HW2.1 (24 character unit)**
 |Joint    |Joint    |Joint    |Joint    |
 |---------|---------|---------|---------|
 |SEGA,IO11|SEGB,IO13|SEGC,IO1 |SEGD,IO5 |
